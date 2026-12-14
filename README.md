@@ -43,6 +43,7 @@ The project aims to convert raw retail data into clear, meaningful insights that
 ## 5. Dataset
 
 The project uses the **Online Retail II** dataset from the UCI Machine Learning Repository. It contains retail transaction records from two time periods, including invoice details, product information, quantities, prices, customer IDs, dates, and countries.
+Dataset Source: [UCI Machine Learning Repository – Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 
 ## 6. Project Workflow
 
